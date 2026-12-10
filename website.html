@@ -1,0 +1,1452 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Meezan Mehdi — Social Media &amp; Digital Marketing Specialist</title>
+  <meta name="description" content="Social Media & Digital Marketing Specialist with 1.5+ years of agency and hospitality experience in Dubai & India. Driving 500,000+ organic LinkedIn impressions, 200,000+ video views, and AED 4,000/mo recurring client revenue." />
+
+  <!-- Google Fonts: Instrument Serif, Playfair Display & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+            serif: ['"Instrument Serif"', '"Playfair Display"', 'Georgia', 'serif'],
+          },
+          colors: {
+            parchment: {
+              light: '#FAF8F2',
+              base: '#F5F2E8',
+              sand: '#EAE5D5',
+              border: '#DDD7C5',
+            },
+            forest: {
+              deep: '#161914',
+              dark: '#232D1E',
+              hover: '#2F3D28',
+              moss: '#7F9A2B',
+              mossDark: '#5B741B',
+              olive: '#6E7454',
+              sage: '#EEF2E3',
+            }
+          },
+          boxShadow: {
+            'soft': '0 12px 32px -8px rgba(22, 25, 20, 0.08)',
+            'editorial': '0 20px 48px -12px rgba(22, 25, 20, 0.10)',
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    body {
+      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+      color: #161914;
+      background-color: #FAF8F2;
+      overflow-x: hidden;
+    }
+
+    .font-editorial {
+      font-family: 'Instrument Serif', 'Playfair Display', Georgia, serif;
+    }
+
+    /* Warm Speckled Organic Parchment Canvas (matching image_777e7f.jpg) */
+    .parchment-hero-bg {
+      background-color: #F7F4EA;
+      background-image:
+        radial-gradient(rgba(110, 116, 84, 0.16) 0.85px, transparent 0.85px),
+        radial-gradient(rgba(127, 154, 43, 0.11) 0.75px, transparent 0.75px),
+        radial-gradient(ellipse at 50% 0%, #FCFBF7 0%, #F5F1E4 65%, #EFEAD8 100%);
+      background-size: 26px 26px, 39px 39px, 100% 100%;
+      background-position: 0 0, 13px 17px, 0 0;
+    }
+
+    /* Subtle Paper Stipple Texture for Alternating Cream Sections */
+    .parchment-surface {
+      background-color: #FAF8F2;
+      background-image: radial-gradient(rgba(110, 116, 84, 0.09) 0.75px, transparent 0.75px);
+      background-size: 28px 28px;
+    }
+
+    /* Hover lift */
+    .lift-card {
+      transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.25s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.25s ease;
+    }
+    .lift-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 20px 44px -12px rgba(22, 25, 20, 0.10);
+    }
+
+    /* Accordion smooth transition */
+    .faq-answer {
+      display: grid;
+      grid-template-rows: 0fr;
+      transition: grid-template-rows 0.28s ease;
+    }
+    .faq-item.open .faq-answer {
+      grid-template-rows: 1fr;
+    }
+    .faq-answer-inner {
+      overflow: hidden;
+    }
+    .faq-chevron {
+      transition: transform 0.25s ease;
+    }
+    .faq-item.open .faq-chevron {
+      transform: rotate(180deg);
+    }
+
+    /* Modal Backdrop */
+    .modal-overlay {
+      background: rgba(22, 25, 20, 0.58);
+      backdrop-filter: blur(4px);
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-forest-dark selection:text-parchment-light">
+
+  <!-- ===================================================================== -->
+  <!-- 1. WARM SPECKLED CREAM HERO & BOTANICAL WILDFLOWER MEADOW BASE        -->
+  <!-- ===================================================================== -->
+  <section class="parchment-hero-bg relative overflow-hidden">
+    <!-- Top Editorial Navigation Bar (matching image_777e7f.jpg) -->
+    <header class="relative z-30 max-w-6xl mx-auto px-5 sm:px-8 pt-6 pb-4">
+      <nav class="flex items-center justify-between">
+        <!-- Left Geometric Diagonal-Split Dark Forest Circular Monogram -->
+        <a href="#" class="flex items-center gap-3 group" aria-label="Meezan Mehdi Home">
+          <span class="w-9 h-9 rounded-full bg-forest-dark flex items-center justify-center shadow-sm transition-transform group-hover:scale-105">
+            <svg class="w-5 h-5 text-parchment-light" viewBox="0 0 24 24" fill="none">
+              <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.6"/>
+              <line x1="6.5" y1="17.5" x2="17.5" y2="6.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+            </svg>
+          </span>
+          <span class="font-semibold text-sm tracking-tight text-forest-deep hidden sm:inline">
+            Meezan Mehdi
+          </span>
+        </a>
+
+        <!-- Center Clean Spaced Navigation Links -->
+        <div class="hidden md:flex items-center gap-8 text-[13.5px] font-medium text-forest-deep/80">
+          <a href="#work" class="hover:text-forest-deep transition-colors">Work</a>
+          <a href="#results" class="hover:text-forest-deep transition-colors">Results</a>
+          <a href="#experience" class="hover:text-forest-deep transition-colors">Experience</a>
+          <a href="#faq" class="hover:text-forest-deep transition-colors">FAQ</a>
+        </div>
+
+        <!-- Right Action Group: LinkedIn Link + Dark Forest Pill CTA -->
+        <div class="flex items-center gap-4 sm:gap-6">
+          <a href="https://www.linkedin.com/in/meezanmehdi" target="_blank" rel="noopener noreferrer" class="text-[13.5px] font-medium text-forest-deep/85 hover:text-forest-deep transition-colors hidden sm:inline">
+            LinkedIn
+          </a>
+          <button onclick="openContactModal()" class="bg-forest-dark hover:bg-forest-hover text-parchment-light text-xs sm:text-[13.5px] font-medium px-5 py-2.5 rounded-full transition-all shadow-sm inline-flex items-center gap-2 cursor-pointer">
+            <span>Contact Me</span>
+            <span aria-hidden="true">&rarr;</span>
+          </button>
+          <button onclick="toggleMobileNav()" aria-label="Open menu" class="md:hidden p-2 rounded-full text-forest-deep hover:bg-parchment-sand/60">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
+            </svg>
+          </button>
+        </div>
+      </nav>
+
+      <!-- Mobile Dropdown Menu -->
+      <div id="mobileNav" class="hidden md:hidden mt-3 bg-parchment-light rounded-2xl shadow-editorial border border-parchment-border p-4 space-y-2 text-sm font-medium text-forest-deep">
+        <a href="#work" onclick="toggleMobileNav()" class="block px-3 py-2 rounded-xl hover:bg-parchment-base">Work &amp; Case Studies</a>
+        <a href="#results" onclick="toggleMobileNav()" class="block px-3 py-2 rounded-xl hover:bg-parchment-base">Verified Metrics</a>
+        <a href="#experience" onclick="toggleMobileNav()" class="block px-3 py-2 rounded-xl hover:bg-parchment-base">Experience &amp; Skills</a>
+        <a href="#faq" onclick="toggleMobileNav()" class="block px-3 py-2 rounded-xl hover:bg-parchment-base">FAQ</a>
+        <a href="https://www.linkedin.com/in/meezanmehdi" target="_blank" rel="noopener noreferrer" class="block px-3 py-2 rounded-xl text-forest-mossDark font-semibold">LinkedIn Profile &nearr;</a>
+      </div>
+    </header>
+
+    <!-- Minimalist Birds Gliding in the Warm Cream Sky (Right Side, matching image_777e7f.jpg) -->
+    <div class="pointer-events-none select-none hidden sm:block absolute right-[10%] md:right-[14%] top-[34%] z-10 opacity-75" aria-hidden="true">
+      <svg width="150" height="115" viewBox="0 0 150 115" fill="none">
+        <path d="M98 18C103 14 108 15 111 19C114 15 119 14 124 18" stroke="#3E4435" stroke-width="1.4" stroke-linecap="round"/>
+        <path d="M126 38C130 35 134 36 136 39C138 36 142 35 146 38" stroke="#3E4435" stroke-width="1.2" stroke-linecap="round"/>
+        <path d="M24 58C29 54 34 55 37 59C40 55 45 54 50 58" stroke="#3E4435" stroke-width="1.4" stroke-linecap="round"/>
+        <path d="M58 76C63 72 68 73 71 77C74 73 79 72 84 76" stroke="#3E4435" stroke-width="1.5" stroke-linecap="round"/>
+        <path d="M104 82C108 79 112 80 114 83C116 80 120 79 124 82" stroke="#3E4435" stroke-width="1.2" stroke-linecap="round"/>
+        <path d="M36 96C40 93 44 94 46 97C48 94 52 93 56 96" stroke="#3E4435" stroke-width="1.2" stroke-linecap="round"/>
+      </svg>
+    </div>
+
+    <!-- Centered High-Contrast Editorial Hero Copy -->
+    <div class="relative z-20 max-w-4xl mx-auto px-5 sm:px-8 pt-10 sm:pt-14 pb-8 sm:pb-12 text-center">
+      <!-- Eyebrow Badge with Small Olive Dots -->
+      <div class="inline-flex items-center gap-2.5 text-xs sm:text-[13px] font-medium text-forest-olive tracking-wide mb-5">
+        <span class="w-1.5 h-1.5 rounded-full bg-forest-moss"></span>
+        <span>Social Media &amp; Performance Marketing</span>
+        <span class="w-1.5 h-1.5 rounded-full bg-forest-moss"></span>
+      </div>
+
+      <!-- Two-Tone High-Contrast Serif Headline -->
+      <h1 class="font-editorial text-[3.15rem] sm:text-[4.65rem] md:text-[5.5rem] leading-[0.98] tracking-tight mb-6">
+        <span class="block text-forest-deep font-normal">Fresh Perspective,</span>
+        <span class="block text-forest-moss italic font-normal mt-1">Measurable Growth.</span>
+      </h1>
+
+      <!-- Grounded Subtitle -->
+      <p class="text-[#4A4E44] text-sm sm:text-base md:text-[17px] max-w-2xl mx-auto leading-relaxed font-normal mb-8">
+        1.5+ years driving <strong class="font-semibold text-forest-deep">500,000+ organic LinkedIn impressions</strong>, <strong class="font-semibold text-forest-deep">&#8377;27.87 Meta Ads CPL</strong>, and <strong class="font-semibold text-forest-deep">AED 4,000/mo</strong> recurring client revenue across Dubai &amp; India.
+      </p>
+
+      <!-- Dual Pill CTAs -->
+      <div class="flex flex-wrap items-center justify-center gap-3.5">
+        <button onclick="openContactModal()" class="bg-forest-dark hover:bg-forest-hover text-parchment-light text-xs sm:text-sm font-medium px-6 py-3.5 rounded-full shadow-soft transition-all inline-flex items-center gap-2.5 cursor-pointer">
+          <span>Contact Me</span>
+          <span aria-hidden="true">&rarr;</span>
+        </button>
+        <a href="#work" class="bg-[#FBF9F3]/90 hover:bg-white text-forest-deep border border-[#D8D4C5] text-xs sm:text-sm font-medium px-6 py-3.5 rounded-full transition-all inline-flex items-center gap-2">
+          <svg class="w-4 h-4 text-forest-olive" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/>
+            <path stroke-linecap="round" stroke-linejoin="round" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"/>
+          </svg>
+          <span>Explore Case Studies</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- =================================================================== -->
+    <!-- LAYERED BOTANICAL MEADOW & WILDFLOWER ILLUSTRATION BASE             -->
+    <!-- =================================================================== -->
+    <div class="relative z-10 w-full pt-4 sm:pt-8 select-none">
+      <!-- Rich SVG Botanical Meadow, Grassy Mounds & Wildflowers -->
+      <div class="relative w-full overflow-hidden leading-none">
+        <svg viewBox="0 0 1440 310" preserveAspectRatio="xMidYMax slice" class="w-full h-[210px] sm:h-[265px] md:h-[305px] block" aria-hidden="true">
+          <defs>
+            <!-- Soft Daylight Moss Hill Fills (Organic & Layered, Non-Neon) -->
+            <linearGradient id="hillBack" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#87A62E"/>
+              <stop offset="100%" stop-color="#4D6818"/>
+            </linearGradient>
+            <linearGradient id="hillMid" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#759424"/>
+              <stop offset="100%" stop-color="#3B5312"/>
+            </linearGradient>
+            <linearGradient id="hillFront" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#617E1C"/>
+              <stop offset="55%" stop-color="#354A11"/>
+              <stop offset="100%" stop-color="#22310B"/>
+            </linearGradient>
+          </defs>
+
+          <!-- Delicate Botanical Stems & Wildflower Clusters Rising Behind the Hills -->
+          <g stroke="#5F7921" stroke-width="2" stroke-linecap="round" fill="none">
+            <!-- Left Lavender/Rose Stems -->
+            <path d="M180 215 Q172 175 162 148"/>
+            <path d="M210 210 Q215 170 222 142"/>
+            <path d="M295 190 Q288 152 278 128"/>
+            <!-- Center-Left Tall Marigold Stems -->
+            <path d="M430 175 Q424 128 416 96"/>
+            <path d="M452 172 Q455 122 462 88"/>
+            <path d="M475 174 Q486 132 496 104"/>
+            <path d="M512 178 Q522 140 534 116"/>
+            <!-- Center-Right Wild Blossom Stems -->
+            <path d="M775 195 Q768 156 760 132"/>
+            <path d="M895 182 Q890 138 884 108"/>
+            <path d="M922 180 Q930 136 940 106"/>
+            <path d="M950 185 Q962 146 974 122"/>
+            <!-- Right Meadow Stems -->
+            <path d="M1135 205 Q1128 164 1118 138"/>
+            <path d="M1230 212 Q1238 172 1248 145"/>
+          </g>
+
+          <!-- Wildflower Blossoms (Marigold Golds, Coral Pinks, Cream Daisies) -->
+          <g>
+            <!-- Tall Marigold Cluster (Center-Left, matching image_777e7f.jpg) -->
+            <circle cx="416" cy="95" r="9" fill="#F2A922"/>
+            <circle cx="416" cy="95" r="4" fill="#B5650D"/>
+            <circle cx="436" cy="106" r="7.5" fill="#F7C244"/>
+            <circle cx="462" cy="87" r="10.5" fill="#EE9B1B"/>
+            <circle cx="462" cy="87" r="4.5" fill="#9E5208"/>
+            <circle cx="484" cy="98" r="8" fill="#F5B832"/>
+            <circle cx="498" cy="105" r="8.5" fill="#EA8E1A"/>
+            <circle cx="534" cy="116" r="7" fill="#F7C244"/>
+
+            <!-- Coral & Pink Meadow Blossoms -->
+            <circle cx="162" cy="148" r="7.5" fill="#E36D7A"/>
+            <circle cx="162" cy="148" r="3" fill="#F9DCE0"/>
+            <circle cx="222" cy="142" r="8" fill="#D95B6B"/>
+            <circle cx="278" cy="128" r="7" fill="#EDA08C"/>
+            <circle cx="760" cy="132" r="7.5" fill="#E57380"/>
+            <circle cx="884" cy="108" r="8.5" fill="#F2B134"/>
+            <circle cx="940" cy="106" r="8" fill="#E26B79"/>
+            <circle cx="974" cy="122" r="7" fill="#F5F1E3"/>
+            <circle cx="1118" cy="138" r="8" fill="#DF6574"/>
+            <circle cx="1248" cy="145" r="7.5" fill="#F2AE2E"/>
+          </g>
+
+          <!-- Rolling Moss Hill 1 (Back Left & Center Mound) -->
+          <path d="M-40 245 C120 205, 290 142, 475 148 C640 153, 735 198, 910 172 C1085 146, 1270 185, 1480 225 L1480 310 L-40 310 Z" fill="url(#hillBack)"/>
+
+          <!-- Rolling Moss Hill 2 (Mid Undulating Ridge) -->
+          <path d="M-40 258 C160 228, 340 168, 525 182 C700 195, 815 154, 995 178 C1175 202, 1320 222, 1480 245 L1480 310 L-40 310 Z" fill="url(#hillMid)"/>
+
+          <!-- Foreground Wildflower Clusters Nestled on the Grassy Slopes -->
+          <g>
+            <!-- Left Pink & Marigold Slope Cluster -->
+            <circle cx="235" cy="212" r="6.5" fill="#E36877"/>
+            <circle cx="250" cy="206" r="5.5" fill="#F5B832"/>
+            <circle cx="264" cy="215" r="6" fill="#FAF6EA"/>
+            <circle cx="355" cy="182" r="7" fill="#DF5E6E"/>
+            <circle cx="372" cy="176" r="6" fill="#F2A922"/>
+            <circle cx="388" cy="185" r="5.5" fill="#E87D8A"/>
+
+            <!-- Center Ridge Flowers -->
+            <circle cx="578" cy="188" r="6.5" fill="#E36877"/>
+            <circle cx="595" cy="194" r="5.5" fill="#FAF6EA"/>
+            <circle cx="672" cy="205" r="6" fill="#F2A922"/>
+            <circle cx="818" cy="192" r="7" fill="#DF5E6E"/>
+            <circle cx="835" cy="186" r="6" fill="#F7C244"/>
+
+            <!-- Right Ridge Wildflowers & White Daisies -->
+            <circle cx="1032" cy="196" r="7" fill="#E36877"/>
+            <circle cx="1048" cy="204" r="6" fill="#FAF6EA"/>
+            <circle cx="1064" cy="198" r="5.5" fill="#F2A922"/>
+            <circle cx="1168" cy="216" r="6.5" fill="#FAF6EA"/>
+            <circle cx="1184" cy="222" r="5.5" fill="#E36877"/>
+          </g>
+
+          <!-- Rolling Moss Hill 3 (Deep Rich Foreground Base) -->
+          <path d="M-40 272 C190 232, 410 198, 635 224 C850 248, 1060 202, 1480 256 L1480 310 L-40 310 Z" fill="url(#hillFront)"/>
+        </svg>
+
+        <!-- Embedded Client & Vertical Proof Strip Inside the Dark Meadow Base (matching image_777e7f.jpg) -->
+        <div class="bg-[#22310B] text-parchment-light px-5 sm:px-8 pt-1 pb-7 sm:pb-9 text-center">
+          <p class="text-[11px] sm:text-xs text-[#D5DFC2] tracking-wide mb-4">
+            Brands &amp; verticals scaled across Dubai, GCC &amp; India
+          </p>
+          <div class="max-w-4xl mx-auto flex flex-wrap items-center justify-center gap-x-8 sm:gap-x-12 gap-y-3">
+            <span class="font-editorial text-xl sm:text-2xl tracking-tight text-white/95">Serene Media</span>
+            <span class="font-sans font-bold text-sm sm:text-base tracking-tight text-white/95">Swiss Connect Solutions</span>
+            <span class="font-editorial italic text-xl sm:text-2xl text-white/95">Hong Sau Resorts</span>
+            <span class="font-sans font-semibold text-sm sm:text-base tracking-wide text-white/95">ExtraGlam Salon</span>
+            <span class="font-editorial text-xl sm:text-2xl text-white/95">Fine Jewellery Edit</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 2. VERIFIED METRICS & LINKEDIN ORGANIC TRAJECTORY                     -->
+  <!-- ===================================================================== -->
+  <section id="results" class="py-16 sm:py-24 parchment-surface border-b border-parchment-border">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8">
+      <!-- Editorial Section Header -->
+      <div class="max-w-2xl mb-12">
+        <div class="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-widest text-forest-olive mb-3">
+          <span class="w-1.5 h-1.5 rounded-full bg-forest-moss"></span>
+          <span>01 / Verified Performance Proof</span>
+        </div>
+        <h2 class="font-editorial text-4xl sm:text-5xl text-forest-deep leading-[1.06]">
+          Numbers backed by <span class="italic text-forest-mossDark">live dashboards.</span>
+        </h2>
+      </div>
+
+      <!-- 4 Key Commercial Metric Cards -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5 mb-10">
+        <div class="bg-white rounded-2xl p-6 border border-parchment-border lift-card">
+          <div class="text-xs font-semibold text-forest-olive uppercase tracking-wider mb-2">B2B LinkedIn Reach</div>
+          <div class="font-editorial text-4xl sm:text-5xl text-forest-deep mb-1">500,000+</div>
+          <p class="text-xs text-[#4A4E44] leading-relaxed">
+            Organic LinkedIn impressions (320,477 tracked in Jun–Dec 2026) &amp; 15,507+ followers for Swiss Connect Solutions.
+          </p>
+        </div>
+
+        <div class="bg-white rounded-2xl p-6 border border-parchment-border lift-card">
+          <div class="text-xs font-semibold text-forest-olive uppercase tracking-wider mb-2">New Client MRR</div>
+          <div class="font-editorial text-4xl sm:text-5xl text-forest-mossDark mb-1">AED 4,000</div>
+          <p class="text-xs text-[#4A4E44] leading-relaxed">
+            Monthly recurring agency revenue secured directly via targeted B2B LinkedIn outreach &amp; content strategy at Serene Media.
+          </p>
+        </div>
+
+        <div class="bg-white rounded-2xl p-6 border border-parchment-border lift-card">
+          <div class="text-xs font-semibold text-forest-olive uppercase tracking-wider mb-2">Meta Ads Efficiency</div>
+          <div class="font-editorial text-4xl sm:text-5xl text-forest-deep mb-1">&#8377;27.87</div>
+          <p class="text-xs text-[#4A4E44] leading-relaxed">
+            Average Cost Per Lead across 57 qualified Instant Form leads in 48 hours on a &#8377;1,588.45 CBO test budget.
+          </p>
+        </div>
+
+        <div class="bg-white rounded-2xl p-6 border border-parchment-border lift-card">
+          <div class="text-xs font-semibold text-forest-olive uppercase tracking-wider mb-2">Short-Form &amp; Creators</div>
+          <div class="font-editorial text-4xl sm:text-5xl text-forest-mossDark mb-1">200,000+</div>
+          <p class="text-xs text-[#4A4E44] leading-relaxed">
+            Organic video views &amp; 1M+ combined social impressions managing 15+ regional creators/month (50K–100K tier).
+          </p>
+        </div>
+      </div>
+
+      <!-- Interactive LinkedIn & Meta Campaign Analytics Panel -->
+      <div class="bg-white rounded-3xl border border-parchment-border p-6 sm:p-8 shadow-soft">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-6 mb-6 border-b border-parchment-sand">
+          <div>
+            <span class="inline-block text-[11px] font-semibold px-3 py-1 rounded-full bg-forest-sage text-forest-dark mb-2">
+              Swiss Connect Solutions &bull; Organic LinkedIn Analytics
+            </span>
+            <h3 class="font-editorial text-2xl sm:text-3xl text-forest-deep">
+              6-Month Organic Impressions &amp; Discovery Breakdown
+            </h3>
+          </div>
+          <div class="flex flex-wrap gap-3 text-xs">
+            <div class="px-3.5 py-2 rounded-xl bg-parchment-light border border-parchment-border">
+              <span class="text-forest-olive block">Reactions</span>
+              <strong class="text-forest-deep text-sm">2,013 <span class="text-forest-mossDark">(&#9650;22.1%)</span></strong>
+            </div>
+            <div class="px-3.5 py-2 rounded-xl bg-parchment-light border border-parchment-border">
+              <span class="text-forest-olive block">Comments / Reposts</span>
+              <strong class="text-forest-deep text-sm">225 / 51 <span class="text-forest-mossDark">(&#9650;13.3%)</span></strong>
+            </div>
+            <div class="px-3.5 py-2 rounded-xl bg-parchment-light border border-parchment-border">
+              <span class="text-forest-olive block">Members Reached</span>
+              <strong class="text-forest-deep text-sm">45,588</strong>
+            </div>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+          <!-- Custom SVG Organic Line Chart -->
+          <div class="lg:col-span-8">
+            <div class="flex items-center justify-between text-xs text-forest-olive mb-3">
+              <span>Organic Impressions Trajectory (Jun 1 – Dec 1)</span>
+              <span class="font-semibold text-forest-dark">320,477 Organic &bull; 0 Sponsored</span>
+            </div>
+            <div class="bg-parchment-light rounded-2xl p-4 sm:p-5 border border-parchment-sand">
+              <svg viewBox="0 0 560 175" class="w-full h-44 overflow-visible">
+                <!-- Horizontal Grid Lines -->
+                <line x1="42" y1="20" x2="540" y2="20" stroke="#DDD7C5" stroke-dasharray="3,3"/>
+                <line x1="42" y1="55" x2="540" y2="55" stroke="#DDD7C5" stroke-dasharray="3,3"/>
+                <line x1="42" y1="90" x2="540" y2="90" stroke="#DDD7C5" stroke-dasharray="3,3"/>
+                <line x1="42" y1="125" x2="540" y2="125" stroke="#DDD7C5" stroke-dasharray="3,3"/>
+                <line x1="42" y1="150" x2="540" y2="150" stroke="#B7B09C"/>
+
+                <!-- Y-Axis Labels -->
+                <text x="0" y="24" font-size="10" fill="#6E7454">100k</text>
+                <text x="4" y="59" font-size="10" fill="#6E7454">75k</text>
+                <text x="4" y="94" font-size="10" fill="#6E7454">50k</text>
+                <text x="4" y="129" font-size="10" fill="#6E7454">25k</text>
+                <text x="16" y="153" font-size="10" fill="#6E7454">0</text>
+
+                <!-- Organic Impressions Polyline -->
+                <polyline fill="none" stroke="#232D1E" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"
+                  points="55,118 135,54 215,96 295,68 375,66 455,63 530,142"/>
+
+                <!-- Sponsored Baseline (0) -->
+                <line x1="55" y1="149" x2="530" y2="149" stroke="#7F9A2B" stroke-width="1.8" stroke-dasharray="4,4"/>
+
+                <!-- Data Points -->
+                <circle cx="55" cy="118" r="4" fill="#7F9A2B"/>
+                <circle cx="135" cy="54" r="4.5" fill="#232D1E"/>
+                <circle cx="215" cy="96" r="4" fill="#7F9A2B"/>
+                <circle cx="295" cy="68" r="4" fill="#7F9A2B"/>
+                <circle cx="375" cy="66" r="4" fill="#7F9A2B"/>
+                <circle cx="455" cy="63" r="4.5" fill="#232D1E"/>
+                <circle cx="530" cy="142" r="4" fill="#7F9A2B"/>
+
+                <!-- X-Axis Dates -->
+                <text x="42" y="168" font-size="10" fill="#6E7454">Jun 1</text>
+                <text x="122" y="168" font-size="10" fill="#6E7454">Jul 1</text>
+                <text x="200" y="168" font-size="10" fill="#6E7454">Aug 1</text>
+                <text x="280" y="168" font-size="10" fill="#6E7454">Sep 1</text>
+                <text x="360" y="168" font-size="10" fill="#6E7454">Oct 1</text>
+                <text x="440" y="168" font-size="10" fill="#6E7454">Nov 1</text>
+                <text x="512" y="168" font-size="10" fill="#6E7454">Dec 1</text>
+              </svg>
+            </div>
+          </div>
+
+          <!-- Discovery Split & Highlights -->
+          <div class="lg:col-span-4 space-y-4">
+            <div class="p-4 rounded-2xl bg-parchment-light border border-parchment-sand">
+              <div class="text-xs font-semibold text-forest-deep mb-2">Network Discovery Split</div>
+              <div class="flex justify-between text-xs text-forest-olive mb-1.5">
+                <span>In-network followers (60%)</span>
+                <span>Out-of-network (40%)</span>
+              </div>
+              <div class="w-full h-3 rounded-full bg-parchment-sand overflow-hidden flex">
+                <div class="bg-forest-dark h-full" style="width: 60%"></div>
+                <div class="bg-forest-moss h-full" style="width: 40%"></div>
+              </div>
+            </div>
+
+            <div class="p-4 rounded-2xl bg-forest-sage/70 border border-forest-moss/25 space-y-2 text-xs text-forest-deep">
+              <div class="font-bold">Key Strategic Drivers:</div>
+              <p>&bull; Employer-branding &amp; Moldova–UAE recruitment storytelling.</p>
+              <p>&bull; Consistent publishing cadence driving +27% impression growth.</p>
+              <p>&bull; Zero ad spend—100% organic reach &amp; follower compounding.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 3. FILTERABLE PORTFOLIO CASE STUDIES & INTERACTIVE MODAL              -->
+  <!-- ===================================================================== -->
+  <section id="work" class="py-16 sm:py-24 bg-white border-b border-parchment-border">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8">
+      <!-- Header + Filter Pills -->
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10">
+        <div>
+          <div class="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-widest text-forest-olive mb-3">
+            <span class="w-1.5 h-1.5 rounded-full bg-forest-moss"></span>
+            <span>02 / Selected Campaigns &amp; Creative Work</span>
+          </div>
+          <h2 class="font-editorial text-4xl sm:text-5xl text-forest-deep leading-[1.06]">
+            Case studies across <span class="italic text-forest-mossDark">growth &amp; storytelling.</span>
+          </h2>
+        </div>
+
+        <!-- Category Filter Pills -->
+        <div class="flex flex-wrap gap-2">
+          <button onclick="filterPortfolio('all', this)" class="port-filter active bg-forest-dark text-parchment-light text-xs font-medium px-4 py-2 rounded-full transition-colors cursor-pointer">
+            All Work (06)
+          </button>
+          <button onclick="filterPortfolio('linkedin', this)" class="port-filter bg-parchment-light text-forest-deep border border-parchment-border hover:bg-parchment-base text-xs font-medium px-4 py-2 rounded-full transition-colors cursor-pointer">
+            LinkedIn &amp; B2B
+          </button>
+          <button onclick="filterPortfolio('ads', this)" class="port-filter bg-parchment-light text-forest-deep border border-parchment-border hover:bg-parchment-base text-xs font-medium px-4 py-2 rounded-full transition-colors cursor-pointer">
+            Paid Ads &amp; Leads
+          </button>
+          <button onclick="filterPortfolio('social', this)" class="port-filter bg-parchment-light text-forest-deep border border-parchment-border hover:bg-parchment-base text-xs font-medium px-4 py-2 rounded-full transition-colors cursor-pointer">
+            Social &amp; Influencers
+          </button>
+          <button onclick="filterPortfolio('creative', this)" class="port-filter bg-parchment-light text-forest-deep border border-parchment-border hover:bg-parchment-base text-xs font-medium px-4 py-2 rounded-full transition-colors cursor-pointer">
+            Creative &amp; Visuals
+          </button>
+          <button onclick="filterPortfolio('email', this)" class="port-filter bg-parchment-light text-forest-deep border border-parchment-border hover:bg-parchment-base text-xs font-medium px-4 py-2 rounded-full transition-colors cursor-pointer">
+            Email Automation
+          </button>
+        </div>
+      </div>
+
+      <!-- 6 Rich Editorial Case Study Cards -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+        <!-- Case 1: Swiss Connect Solutions (LinkedIn & Recruitment) -->
+        <article data-category="linkedin" onclick="openCaseModal('swiss')" class="port-card group bg-parchment-light rounded-3xl border border-parchment-border overflow-hidden flex flex-col justify-between cursor-pointer lift-card">
+          <div>
+            <!-- Bespoke Editorial Visual Header -->
+            <div class="bg-[#232D1E] p-5 text-parchment-light relative">
+              <div class="flex items-center justify-between text-[11px] text-[#C8D3B4] mb-3">
+                <span>LINKEDIN B2B &amp; RECRUITMENT</span>
+                <span>01</span>
+              </div>
+              <div class="bg-white text-forest-deep rounded-2xl p-4 shadow-sm">
+                <div class="text-[10px] font-bold uppercase tracking-wider text-rose-700 mb-1">Swiss Connect Solutions &bull; UAE &amp; Moldova</div>
+                <div class="font-editorial text-xl leading-snug mb-1.5">"Building Bridges. Connecting Talent."</div>
+                <p class="text-[11px] text-[#4A4E44]">
+                  "The Right Hire Might Be The Missing Piece" &amp; "Manual Hiring is Holding Your Business Back" carousel &amp; video series.
+                </p>
+              </div>
+            </div>
+
+            <div class="p-6">
+              <h3 class="font-editorial text-2xl text-forest-deep mb-2 group-hover:text-forest-mossDark transition-colors">
+                Swiss Connect Solutions — 500K+ Organic LinkedIn Impressions
+              </h3>
+              <p class="text-xs text-[#4A4E44] leading-relaxed mb-4">
+                Scaled B2B recruitment visibility and employer branding to 15,507+ followers and 320,477 tracked impressions with 100% organic content.
+              </p>
+            </div>
+          </div>
+
+          <div class="px-6 py-4 border-t border-parchment-sand flex items-center justify-between text-xs font-semibold text-forest-dark">
+            <span>15,507+ Followers</span>
+            <span class="group-hover:translate-x-1 transition-transform">Inspect Case &rarr;</span>
+          </div>
+        </article>
+
+        <!-- Case 2: Meta Ads Lead Generation (Paid Ads & Leads) -->
+        <article data-category="ads" onclick="openCaseModal('fitness')" class="port-card group bg-parchment-light rounded-3xl border border-parchment-border overflow-hidden flex flex-col justify-between cursor-pointer lift-card">
+          <div>
+            <div class="bg-[#384A1A] p-5 text-parchment-light">
+              <div class="flex items-center justify-between text-[11px] text-[#D7E3C1] mb-3">
+                <span>META ADS LEAD GENERATION</span>
+                <span>02</span>
+              </div>
+              <div class="bg-white text-forest-deep rounded-2xl p-4 shadow-sm">
+                <div class="flex items-center justify-between mb-2">
+                  <span class="text-[10px] font-bold uppercase tracking-wider text-forest-mossDark">48-Hour CBO Sprint</span>
+                  <span class="text-[10px] font-bold bg-forest-sage text-forest-dark px-2 py-0.5 rounded-full">Instant Form</span>
+                </div>
+                <div class="grid grid-cols-3 gap-2 text-center pt-1">
+                  <div class="p-2 rounded-xl bg-parchment-light">
+                    <div class="font-editorial text-xl text-forest-deep">57</div>
+                    <div class="text-[10px] text-forest-olive">Leads</div>
+                  </div>
+                  <div class="p-2 rounded-xl bg-parchment-light">
+                    <div class="font-editorial text-xl text-forest-mossDark">&#8377;27.87</div>
+                    <div class="text-[10px] text-forest-olive">Per Lead</div>
+                  </div>
+                  <div class="p-2 rounded-xl bg-parchment-light">
+                    <div class="font-editorial text-xl text-forest-deep">&#8377;1,588</div>
+                    <div class="text-[10px] text-forest-olive">Spent</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="p-6">
+              <h3 class="font-editorial text-2xl text-forest-deep mb-2 group-hover:text-forest-mossDark transition-colors">
+                Premium Fitness Offer — 57 Qualified Leads in 2 Days
+              </h3>
+              <p class="text-xs text-[#4A4E44] leading-relaxed mb-4">
+                Planned, launched, and A/B tested Meta Ads Instant Forms using Campaign Budget Optimization (CBO) across 12,608 impressions.
+              </p>
+            </div>
+          </div>
+
+          <div class="px-6 py-4 border-t border-parchment-sand flex items-center justify-between text-xs font-semibold text-forest-dark">
+            <span>&#8377;27.87 Avg CPL</span>
+            <span class="group-hover:translate-x-1 transition-transform">Inspect Case &rarr;</span>
+          </div>
+        </article>
+
+        <!-- Case 3: Hong Sau Resorts & Multi-Client Social (Social & Influencers) -->
+        <article data-category="social" onclick="openCaseModal('hong-sau')" class="port-card group bg-parchment-light rounded-3xl border border-parchment-border overflow-hidden flex flex-col justify-between cursor-pointer lift-card">
+          <div>
+            <div class="bg-[#4E6421] p-5 text-parchment-light">
+              <div class="flex items-center justify-between text-[11px] text-[#E1ECCB] mb-3">
+                <span>HOSPITALITY &amp; INFLUENCER OPS</span>
+                <span>03</span>
+              </div>
+              <div class="bg-white text-forest-deep rounded-2xl p-4 shadow-sm">
+                <div class="text-[10px] font-bold uppercase tracking-wider text-forest-mossDark mb-1">Hong Sau Resorts &bull; ExtraGlam &bull; Dining</div>
+                <div class="font-editorial text-xl leading-snug mb-1.5">200,000+ Views &amp; 15 Creators / Month</div>
+                <p class="text-[11px] text-[#4A4E44]">
+                  900+ resort guests served in 3 months &bull; 230.7K &amp; 2.7L 30-day Instagram views across hospitality &amp; restaurant accounts.
+                </p>
+              </div>
+            </div>
+
+            <div class="p-6">
+              <h3 class="font-editorial text-2xl text-forest-deep mb-2 group-hover:text-forest-mossDark transition-colors">
+                Hospitality Growth &amp; Creator Partnerships (5 Accounts)
+              </h3>
+              <p class="text-xs text-[#4A4E44] leading-relaxed mb-4">
+                Negotiated 15+ monthly regional creators (50K–100K followers) at Hong Sau Resorts and 10+ campaigns for ExtraGlam Salon.
+              </p>
+            </div>
+          </div>
+
+          <div class="px-6 py-4 border-t border-parchment-sand flex items-center justify-between text-xs font-semibold text-forest-dark">
+            <span>1M+ Total Impressions</span>
+            <span class="group-hover:translate-x-1 transition-transform">Inspect Case &rarr;</span>
+          </div>
+        </article>
+
+        <!-- Case 4: Serene Media Agency Creative & Visual Storytelling (Creative & Visuals) -->
+        <article data-category="creative" onclick="openCaseModal('serene')" class="port-card group bg-parchment-light rounded-3xl border border-parchment-border overflow-hidden flex flex-col justify-between cursor-pointer lift-card">
+          <div>
+            <div class="bg-[#2C3524] p-5 text-parchment-light">
+              <div class="flex items-center justify-between text-[11px] text-[#CBD3C0] mb-3">
+                <span>CREATIVE STRATEGY &amp; COPY</span>
+                <span>04</span>
+              </div>
+              <div class="bg-white text-forest-deep rounded-2xl p-4 shadow-sm">
+                <div class="text-[10px] font-bold uppercase tracking-wider text-blue-700 mb-1">Serene Media &bull; Dubai, UAE</div>
+                <div class="font-editorial text-xl leading-snug mb-1.5">"Eagle Eye SEO" &amp; "10 Ways to Turn Social Into Sales"</div>
+                <p class="text-[11px] text-[#4A4E44]">
+                  Scroll-stopping visual metaphors, agency ad creatives, and LinkedIn outreach that closed AED 4,000/mo MRR.
+                </p>
+              </div>
+            </div>
+
+            <div class="p-6">
+              <h3 class="font-editorial text-2xl text-forest-deep mb-2 group-hover:text-forest-mossDark transition-colors">
+                Serene Media — Agency Concepts &amp; AED 4,000/mo MRR
+              </h3>
+              <p class="text-xs text-[#4A4E44] leading-relaxed mb-4">
+                Translated marketing strategy into bold visual storytelling and outbound LinkedIn positioning that won a recurring agency client.
+              </p>
+            </div>
+          </div>
+
+          <div class="px-6 py-4 border-t border-parchment-sand flex items-center justify-between text-xs font-semibold text-forest-dark">
+            <span>AED 4,000/mo Secured</span>
+            <span class="group-hover:translate-x-1 transition-transform">Inspect Case &rarr;</span>
+          </div>
+        </article>
+
+        <!-- Case 5: Fine Jewellery Grid & AI-Assisted Production (Creative & Visuals) -->
+        <article data-category="creative" onclick="openCaseModal('jewellery')" class="port-card group bg-parchment-light rounded-3xl border border-parchment-border overflow-hidden flex flex-col justify-between cursor-pointer lift-card">
+          <div>
+            <div class="bg-[#5C5343] p-5 text-parchment-light">
+              <div class="flex items-center justify-between text-[11px] text-[#E6DFD3] mb-3">
+                <span>LUXURY GRID &amp; AI PRODUCTION</span>
+                <span>05</span>
+              </div>
+              <div class="bg-[#FBF7F0] text-forest-deep rounded-2xl p-4 shadow-sm">
+                <div class="text-[10px] font-bold uppercase tracking-wider text-amber-800 mb-1">The Gold Collection &bull; Video Reels</div>
+                <div class="font-editorial text-xl leading-snug mb-1.5">"A Classic in Gold" &amp; Timex Marlin Spec Ad</div>
+                <p class="text-[11px] text-[#4A4E44]">
+                  Cohesive 6-tile luxury Instagram grid planning + AI-generated commercial product &amp; brand videos.
+                </p>
+              </div>
+            </div>
+
+            <div class="p-6">
+              <h3 class="font-editorial text-2xl text-forest-deep mb-2 group-hover:text-forest-mossDark transition-colors">
+                Fine Jewellery Grid &amp; AI-Assisted Commercial Video
+              </h3>
+              <p class="text-xs text-[#4A4E44] leading-relaxed mb-4">
+                Blended luxury editorial grid planning with AI-assisted product visuals and 3 produced video reels (clickable inside case modal).
+              </p>
+            </div>
+          </div>
+
+          <div class="px-6 py-4 border-t border-parchment-sand flex items-center justify-between text-xs font-semibold text-forest-dark">
+            <span>3 Video Links Inside</span>
+            <span class="group-hover:translate-x-1 transition-transform">Watch &amp; Inspect &rarr;</span>
+          </div>
+        </article>
+
+        <!-- Case 6: Hospitality Email Marketing & Automation (Email Automation) -->
+        <article data-category="email" onclick="openCaseModal('email')" class="port-card group bg-parchment-light rounded-3xl border border-parchment-border overflow-hidden flex flex-col justify-between cursor-pointer lift-card">
+          <div>
+            <div class="bg-[#334127] p-5 text-parchment-light">
+              <div class="flex items-center justify-between text-[11px] text-[#D3DEC7] mb-3">
+                <span>LIFECYCLE EMAIL AUTOMATION</span>
+                <span>06</span>
+              </div>
+              <div class="bg-white text-forest-deep rounded-2xl p-4 shadow-sm">
+                <div class="text-[10px] font-bold uppercase tracking-wider text-forest-mossDark mb-1">3 Automated Resort Sequences</div>
+                <div class="font-editorial text-xl leading-snug mb-1.5">Welcome, Abandoned Booking &amp; Post-Checkout</div>
+                <p class="text-[11px] text-[#4A4E44]">
+                  End-to-end email design, conversion copywriting ("WELCOME10"), room-hold urgency &amp; 30-sec review capture flows.
+                </p>
+              </div>
+            </div>
+
+            <div class="p-6">
+              <h3 class="font-editorial text-2xl text-forest-deep mb-2 group-hover:text-forest-mossDark transition-colors">
+                Hospitality Email Flows — Nurture, Recovery &amp; Reviews
+              </h3>
+              <p class="text-xs text-[#4A4E44] leading-relaxed mb-4">
+                Designed, wrote, and configured multi-step email workflows supporting direct resort bookings and post-stay guest reviews.
+              </p>
+            </div>
+          </div>
+
+          <div class="px-6 py-4 border-t border-parchment-sand flex items-center justify-between text-xs font-semibold text-forest-dark">
+            <span>12 Email Templates</span>
+            <span class="group-hover:translate-x-1 transition-transform">Inspect Flows &rarr;</span>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 4. EXPERIENCE, CORE SKILLS & EDUCATION TIMELINE                       -->
+  <!-- ===================================================================== -->
+  <section id="experience" class="py-16 sm:py-24 parchment-surface border-b border-parchment-border">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8">
+      <div class="max-w-2xl mb-12">
+        <div class="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-widest text-forest-olive mb-3">
+          <span class="w-1.5 h-1.5 rounded-full bg-forest-moss"></span>
+          <span>03 / Career Timeline &amp; Toolkit</span>
+        </div>
+        <h2 class="font-editorial text-4xl sm:text-5xl text-forest-deep leading-[1.06]">
+          Agency agility meets <span class="italic text-forest-mossDark">commercial discipline.</span>
+        </h2>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+        <!-- Left 7 Cols: Experience Timeline -->
+        <div class="lg:col-span-7 space-y-6">
+          <!-- Role 1 -->
+          <div class="bg-white rounded-3xl p-6 sm:p-8 border border-parchment-border shadow-soft">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+              <span class="text-xs font-semibold px-3 py-1 rounded-full bg-forest-sage text-forest-dark">
+                Nov 2025 – Present
+              </span>
+              <span class="text-xs font-medium text-forest-olive">Dubai, UAE (Remote)</span>
+            </div>
+            <h3 class="font-editorial text-2xl sm:text-3xl text-forest-deep">Social Media Specialist</h3>
+            <div class="text-sm font-semibold text-forest-mossDark mb-4">Serene Media</div>
+            <ul class="space-y-2.5 text-xs sm:text-[13.5px] text-[#4A4E44] leading-relaxed">
+              <li class="flex items-start gap-2.5">
+                <span class="text-forest-mossDark font-bold mt-0.5">&#10003;</span>
+                <span><strong class="text-forest-deep">Business Development Impact:</strong> Executed targeted LinkedIn outreach and content strategy that directly secured a new agency client worth <strong class="text-forest-deep">AED 4,000 in monthly recurring revenue (MRR)</strong>.</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="text-forest-mossDark font-bold mt-0.5">&#10003;</span>
+                <span><strong class="text-forest-deep">B2B LinkedIn Growth:</strong> Managed LinkedIn content strategy, employer-branding campaigns, and engagement for Swiss Connect Solutions, generating <strong class="text-forest-deep">500,000+ total / 286,324–320,477 tracked impressions</strong> and growing the page to <strong class="text-forest-deep">15,507+ followers</strong>.</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="text-forest-mossDark font-bold mt-0.5">&#10003;</span>
+                <span><strong class="text-forest-deep">Multi-Client Account Management:</strong> Planned content calendars, creative production, and publishing across 4 client accounts spanning recruitment, hospitality/salon, jewellery, and digital marketing.</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="text-forest-mossDark font-bold mt-0.5">&#10003;</span>
+                <span><strong class="text-forest-deep">Influencer &amp; Creative Production:</strong> Coordinated 10+ regional influencer campaigns for ExtraGlam Salon (50K–100K follower tier) and delivered AI-assisted recruitment &amp; ad visuals.</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Role 2 -->
+          <div class="bg-white rounded-3xl p-6 sm:p-8 border border-parchment-border shadow-soft">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+              <span class="text-xs font-semibold px-3 py-1 rounded-full bg-parchment-base text-forest-deep border border-parchment-border">
+                June 2025 – Nov 2025
+              </span>
+              <span class="text-xs font-medium text-forest-olive">Bangalore, India</span>
+            </div>
+            <h3 class="font-editorial text-2xl sm:text-3xl text-forest-deep">Social Media Manager</h3>
+            <div class="text-sm font-semibold text-forest-mossDark mb-4">Hong Sau Resorts</div>
+            <ul class="space-y-2.5 text-xs sm:text-[13.5px] text-[#4A4E44] leading-relaxed">
+              <li class="flex items-start gap-2.5">
+                <span class="text-forest-mossDark font-bold mt-0.5">&#10003;</span>
+                <span><strong class="text-forest-deep">Organic Reach &amp; Content Strategy:</strong> Generated <strong class="text-forest-deep">200,000+ organic views</strong> through strategic short-form video planning and hospitality storytelling to support brand awareness and direct bookings (900+ guests served in 3 months).</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="text-forest-mossDark font-bold mt-0.5">&#10003;</span>
+                <span><strong class="text-forest-deep">Influencer Partnerships:</strong> Negotiated and executed monthly influencer marketing campaigns with <strong class="text-forest-deep">15 regional creators per month</strong> (50K–100K followers).</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="text-forest-mossDark font-bold mt-0.5">&#10003;</span>
+                <span><strong class="text-forest-deep">Email Marketing &amp; Automation:</strong> Designed, wrote, and configured automated hospitality email workflows—Welcome, Abandoned Booking, and Post-Checkout flows.</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Right 5 Cols: Core Skills, Certifications & Education -->
+        <div class="lg:col-span-5 space-y-6">
+          <!-- Core Skills & Tools -->
+          <div class="bg-white rounded-3xl p-6 sm:p-7 border border-parchment-border shadow-soft">
+            <h3 class="font-editorial text-2xl text-forest-deep mb-4">Core Skills &amp; Tools</h3>
+            <div class="space-y-4 text-xs">
+              <div>
+                <div class="font-bold text-forest-dark uppercase tracking-wider mb-2">Social Media &amp; Content Strategy</div>
+                <div class="flex flex-wrap gap-1.5">
+                  <span class="px-2.5 py-1 rounded-full bg-parchment-light border border-parchment-border text-forest-deep">Social Media Management</span>
+                  <span class="px-2.5 py-1 rounded-full bg-parchment-light border border-parchment-border text-forest-deep">Content Calendar Planning</span>
+                  <span class="px-2.5 py-1 rounded-full bg-parchment-light border border-parchment-border text-forest-deep">LinkedIn B2B Growth</span>
+                  <span class="px-2.5 py-1 rounded-full bg-parchment-light border border-parchment-border text-forest-deep">Instagram Grid Planning</span>
+                  <span class="px-2.5 py-1 rounded-full bg-parchment-light border border-parchment-border text-forest-deep">Influencer Marketing</span>
+                  <span class="px-2.5 py-1 rounded-full bg-parchment-light border border-parchment-border text-forest-deep">Employer Branding</span>
+                </div>
+              </div>
+
+              <div>
+                <div class="font-bold text-forest-dark uppercase tracking-wider mb-2">Performance, Email &amp; Analytics</div>
+                <div class="flex flex-wrap gap-1.5">
+                  <span class="px-2.5 py-1 rounded-full bg-forest-sage/70 border border-forest-moss/25 text-forest-dark font-medium">Meta Ads Manager (CBO, A/B)</span>
+                  <span class="px-2.5 py-1 rounded-full bg-forest-sage/70 border border-forest-moss/25 text-forest-dark font-medium">Meta Pixel &amp; Conversion Tracking</span>
+                  <span class="px-2.5 py-1 rounded-full bg-forest-sage/70 border border-forest-moss/25 text-forest-dark font-medium">Email Automation Flows</span>
+                  <span class="px-2.5 py-1 rounded-full bg-forest-sage/70 border border-forest-moss/25 text-forest-dark font-medium">Google Analytics 4 (GA4)</span>
+                  <span class="px-2.5 py-1 rounded-full bg-forest-sage/70 border border-forest-moss/25 text-forest-dark font-medium">Google Ads</span>
+                </div>
+              </div>
+
+              <div>
+                <div class="font-bold text-forest-dark uppercase tracking-wider mb-2">Creative &amp; AI Production</div>
+                <div class="flex flex-wrap gap-1.5">
+                  <span class="px-2.5 py-1 rounded-full bg-parchment-light border border-parchment-border text-forest-deep">Creative Strategy</span>
+                  <span class="px-2.5 py-1 rounded-full bg-parchment-light border border-parchment-border text-forest-deep">Marketing Copywriting</span>
+                  <span class="px-2.5 py-1 rounded-full bg-parchment-light border border-parchment-border text-forest-deep">Graphic Design (Canva)</span>
+                  <span class="px-2.5 py-1 rounded-full bg-parchment-light border border-parchment-border text-forest-deep">AI Image &amp; Video Production</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Education, Certifications & Languages -->
+          <div class="bg-white rounded-3xl p-6 sm:p-7 border border-parchment-border shadow-soft space-y-4 text-xs">
+            <div>
+              <div class="text-[11px] font-bold uppercase tracking-wider text-forest-olive mb-1">Education</div>
+              <div class="font-editorial text-xl text-forest-deep">Bachelor of Commerce (B.Com)</div>
+              <div class="text-[#4A4E44]">Govt. First Grade College &bull; Graduated 2025</div>
+              <div class="text-[11px] text-forest-olive mt-0.5">Coursework: Marketing, Business Management, Accounting, Financial Management</div>
+            </div>
+
+            <div class="pt-3 border-t border-parchment-sand">
+              <div class="text-[11px] font-bold uppercase tracking-wider text-forest-olive mb-1.5">Certifications</div>
+              <div class="flex flex-wrap gap-2">
+                <span class="px-3 py-1 rounded-full bg-forest-dark text-parchment-light font-medium">Performance Marketing (Tutedude)</span>
+                <span class="px-3 py-1 rounded-full bg-forest-dark text-parchment-light font-medium">AI Fluency (Anthropic)</span>
+              </div>
+            </div>
+
+            <div class="pt-3 border-t border-parchment-sand">
+              <div class="text-[11px] font-bold uppercase tracking-wider text-forest-olive mb-1">Languages</div>
+              <div class="font-medium text-forest-deep">English (Fluent), Hindi, Urdu, Kannada</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 5. EDITORIAL FAQ ACCORDION                                            -->
+  <!-- ===================================================================== -->
+  <section id="faq" class="py-16 sm:py-24 bg-white border-b border-parchment-border">
+    <div class="max-w-3xl mx-auto px-5 sm:px-8">
+      <div class="text-center mb-12">
+        <div class="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-widest text-forest-olive mb-3">
+          <span class="w-1.5 h-1.5 rounded-full bg-forest-moss"></span>
+          <span>04 / Questions &amp; Collaboration</span>
+          <span class="w-1.5 h-1.5 rounded-full bg-forest-moss"></span>
+        </div>
+        <h2 class="font-editorial text-4xl sm:text-5xl text-forest-deep">
+          Frequently asked <span class="italic text-forest-mossDark">questions.</span>
+        </h2>
+      </div>
+
+      <div class="space-y-3">
+        <!-- FAQ 1 -->
+        <div class="faq-item open rounded-2xl border border-parchment-border bg-parchment-light px-6 py-4">
+          <button onclick="toggleFaq(this)" class="w-full flex items-center justify-between gap-4 text-left font-semibold text-sm sm:text-[15px] text-forest-deep cursor-pointer">
+            <span>What roles and working arrangements are you currently open to?</span>
+            <svg class="faq-chevron w-4 h-4 text-forest-olive shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
+            </svg>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              <p class="pt-3 text-xs sm:text-sm text-[#4A4E44] leading-relaxed">
+                I am open to full-time remote roles (UAE, GCC, and international teams), hybrid roles in Bangalore/India, as well as monthly retainers for B2B LinkedIn growth, social media management, and Meta Ads lead generation.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- FAQ 2 -->
+        <div class="faq-item rounded-2xl border border-parchment-border bg-parchment-light px-6 py-4">
+          <button onclick="toggleFaq(this)" class="w-full flex items-center justify-between gap-4 text-left font-semibold text-sm sm:text-[15px] text-forest-deep cursor-pointer">
+            <span>How did you drive 500,000+ organic LinkedIn impressions without paid spend?</span>
+            <svg class="faq-chevron w-4 h-4 text-forest-olive shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
+            </svg>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              <p class="pt-3 text-xs sm:text-sm text-[#4A4E44] leading-relaxed">
+                By combining sharp employer-branding positioning, visual storytelling carousels, consistent publishing schedules, and active network engagement—reaching 45,588 members with 40% out-of-network discovery at Swiss Connect Solutions.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- FAQ 3 -->
+        <div class="faq-item rounded-2xl border border-parchment-border bg-parchment-light px-6 py-4">
+          <button onclick="toggleFaq(this)" class="w-full flex items-center justify-between gap-4 text-left font-semibold text-sm sm:text-[15px] text-forest-deep cursor-pointer">
+            <span>How do you structure low-CPL Meta Ads lead generation campaigns?</span>
+            <svg class="faq-chevron w-4 h-4 text-forest-olive shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
+            </svg>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              <p class="pt-3 text-xs sm:text-sm text-[#4A4E44] leading-relaxed">
+                I use Campaign Budget Optimization (CBO) paired with broad audience signals, A/B tested ad creatives, and native Meta Instant Forms—delivering 57 qualified fitness leads in 2 days at &#8377;27.87 Cost Per Lead on a &#8377;1,588.45 budget.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- FAQ 4 -->
+        <div class="faq-item rounded-2xl border border-parchment-border bg-parchment-light px-6 py-4">
+          <button onclick="toggleFaq(this)" class="w-full flex items-center justify-between gap-4 text-left font-semibold text-sm sm:text-[15px] text-forest-deep cursor-pointer">
+            <span>Can you handle end-to-end influencer campaigns and email automation?</span>
+            <svg class="faq-chevron w-4 h-4 text-forest-olive shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
+            </svg>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              <p class="pt-3 text-xs sm:text-sm text-[#4A4E44] leading-relaxed">
+                Yes. At Hong Sau Resorts and ExtraGlam Salon, I managed 15+ regional creators/month (50K–100K follower tier) from outreach to reel delivery, while building Welcome, Abandoned Booking, and Post-Checkout email flows.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 6. EDITORIAL BOTANICAL CONTACT CTA & OVERSIZED WORDMARK FOOTER        -->
+  <!-- ===================================================================== -->
+  <section id="contact" class="py-14 sm:py-20 parchment-surface">
+    <div class="max-w-5xl mx-auto px-5 sm:px-8">
+      <!-- Deep Forest-Olive Editorial Contact Card -->
+      <div class="bg-forest-dark text-parchment-light rounded-3xl p-8 sm:p-12 md:p-14 shadow-editorial relative overflow-hidden">
+        <!-- Subtle Botanical Leaf Line Art Accent -->
+        <svg class="hidden md:block absolute right-8 bottom-0 w-56 h-56 text-forest-moss/15 pointer-events-none" viewBox="0 0 200 200" fill="none" aria-hidden="true">
+          <path d="M30 190 C60 120, 110 70, 180 20" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+          <path d="M75 135 C45 125, 35 100, 55 80 C75 95, 80 115, 75 135 Z" fill="currentColor"/>
+          <path d="M115 95 C145 95, 165 115, 150 135 C130 125, 120 110, 115 95 Z" fill="currentColor"/>
+          <path d="M135 65 C105 55, 95 30, 115 15 C135 30, 140 50, 135 65 Z" fill="currentColor"/>
+        </svg>
+
+        <div class="relative z-10 max-w-2xl">
+          <div class="inline-flex items-center gap-2 text-xs font-medium text-[#C8D4B2] mb-4">
+            <span class="w-1.5 h-1.5 rounded-full bg-forest-moss"></span>
+            <span>Open to Opportunities &bull; Dubai, UAE &amp; India</span>
+          </div>
+
+          <h2 class="font-editorial text-4xl sm:text-5xl md:text-[3.4rem] leading-[1.04] text-white mb-4">
+            Let&rsquo;s Collaborate on Your Next <span class="italic text-[#B5D15A]">Growth Campaign.</span>
+          </h2>
+
+          <p class="text-sm sm:text-base text-[#D7DEC9] leading-relaxed mb-8">
+            Whether you&rsquo;re hiring a Social Media &amp; Performance Marketer or scaling B2B LinkedIn and paid leads, send a quick brief or reach out directly below.
+          </p>
+
+          <!-- Primary CTA + Direct Copy & Channel Buttons -->
+          <div class="flex flex-wrap items-center gap-3 mb-7">
+            <button onclick="openContactModal()" class="bg-[#88A62E] hover:bg-[#97B737] text-forest-deep font-semibold text-xs sm:text-sm px-6 py-3.5 rounded-full transition-colors inline-flex items-center gap-2 cursor-pointer">
+              <span>Contact Me</span>
+              <span aria-hidden="true">&rarr;</span>
+            </button>
+
+            <a href="https://wa.me/916363704157?text=Hi%20Meezan%2C%20I%20reviewed%20your%20portfolio%20and%20would%20like%20to%20connect." target="_blank" rel="noopener noreferrer" class="bg-white/10 hover:bg-white/15 text-white border border-white/15 text-xs sm:text-sm font-medium px-5 py-3.5 rounded-full transition-colors">
+              WhatsApp &nearr;
+            </a>
+
+            <a href="https://www.linkedin.com/in/meezanmehdi" target="_blank" rel="noopener noreferrer" class="bg-white/10 hover:bg-white/15 text-white border border-white/15 text-xs sm:text-sm font-medium px-5 py-3.5 rounded-full transition-colors">
+              LinkedIn &nearr;
+            </a>
+          </div>
+
+          <!-- One-Click Copy Pills for Email & Phone -->
+          <div class="flex flex-wrap items-center gap-2.5 text-xs">
+            <button onclick="copyText('itsmeezanmehdi@gmail.com')" class="bg-black/25 hover:bg-black/40 text-[#E5ECDA] border border-white/10 px-4 py-2 rounded-full transition-colors inline-flex items-center gap-2 cursor-pointer">
+              <span>itsmeezanmehdi@gmail.com</span>
+              <span class="text-[#B5D15A] font-semibold">Copy</span>
+            </button>
+
+            <button onclick="copyText('+91 6363704157')" class="bg-black/25 hover:bg-black/40 text-[#E5ECDA] border border-white/10 px-4 py-2 rounded-full transition-colors inline-flex items-center gap-2 cursor-pointer">
+              <span>+91 6363704157</span>
+              <span class="text-[#B5D15A] font-semibold">Copy</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Minimalist Editorial Footer + Oversized Subtle Watermark -->
+  <footer class="bg-parchment-light pt-10 pb-8 border-t border-parchment-border overflow-hidden">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8">
+      <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6 pb-8 text-xs text-forest-olive">
+        <div class="flex items-center gap-3">
+          <span class="w-7 h-7 rounded-full bg-forest-dark text-parchment-light flex items-center justify-center">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none">
+              <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.6"/>
+              <line x1="6.5" y1="17.5" x2="17.5" y2="6.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+            </svg>
+          </span>
+          <span class="font-semibold text-forest-deep">Meezan Mehdi</span>
+          <span>&bull; Social Media &amp; Digital Marketing Specialist</span>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-6">
+          <a href="#work" class="hover:text-forest-deep transition-colors">Work</a>
+          <a href="#results" class="hover:text-forest-deep transition-colors">Results</a>
+          <a href="#experience" class="hover:text-forest-deep transition-colors">Experience</a>
+          <a href="mailto:itsmeezanmehdi@gmail.com" class="hover:text-forest-deep transition-colors">itsmeezanmehdi@gmail.com</a>
+        </div>
+      </div>
+
+      <!-- Oversized Subtle Editorial Watermark -->
+      <div class="select-none pointer-events-none text-center my-2">
+        <div class="font-editorial text-[15vw] lg:text-[156px] leading-[0.86] tracking-tight text-parchment-sand/85">
+          Meezan Mehdi
+        </div>
+      </div>
+
+      <div class="pt-6 border-t border-parchment-sand flex flex-col sm:flex-row items-center justify-between gap-3 text-[11px] text-forest-olive">
+        <div>&copy; 2026 Meezan Mehdi. All Rights Reserved.</div>
+        <div>India &bull; Dubai, UAE (Remote / Hybrid)</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================================================================== -->
+  <!-- MODAL 1: CASE STUDY DETAIL MODAL                                      -->
+  <!-- ===================================================================== -->
+  <div id="caseModal" class="hidden fixed inset-0 z-50 modal-overlay flex items-center justify-center p-4 overflow-y-auto" role="dialog" aria-modal="true">
+    <div class="bg-parchment-light rounded-3xl max-w-2xl w-full shadow-2xl border border-parchment-border overflow-hidden my-auto">
+      <div class="bg-parchment-base border-b border-parchment-border px-6 py-4 flex items-center justify-between">
+        <span id="caseModalTag" class="text-xs font-bold text-forest-mossDark uppercase tracking-wider">Case Study</span>
+        <button onclick="closeCaseModal()" class="w-8 h-8 rounded-full bg-white border border-parchment-border hover:bg-parchment-sand/50 flex items-center justify-center text-forest-deep text-sm cursor-pointer">
+          &times;
+        </button>
+      </div>
+      <div id="caseModalContent" class="p-6 sm:p-8 max-h-[78vh] overflow-y-auto bg-white">
+        <!-- Populated dynamically -->
+      </div>
+      <div class="bg-parchment-base border-t border-parchment-border px-6 py-4 flex items-center justify-between">
+        <span class="text-xs text-forest-olive">Want similar results for your team?</span>
+        <button onclick="closeCaseModal(); openContactModal();" class="bg-forest-dark hover:bg-forest-hover text-parchment-light text-xs font-semibold px-5 py-2.5 rounded-full transition-colors cursor-pointer">
+          Contact Me &rarr;
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- MODAL 2: INTERACTIVE CONTACT ME DRAWER / MODAL                        -->
+  <!-- ===================================================================== -->
+  <div id="contactModal" class="hidden fixed inset-0 z-50 modal-overlay flex items-center justify-center p-4 overflow-y-auto" role="dialog" aria-modal="true">
+    <div class="bg-white rounded-3xl max-w-lg w-full shadow-2xl border border-parchment-border overflow-hidden my-auto">
+      <div class="bg-forest-dark px-6 py-6 text-parchment-light">
+        <div class="flex items-center justify-between">
+          <span class="inline-flex items-center gap-2 bg-white/10 text-[#D7E3C1] text-[11px] font-medium px-3 py-1 rounded-full">
+            <span class="w-1.5 h-1.5 rounded-full bg-[#97B737]"></span>
+            Available for Roles &amp; Retainers
+          </span>
+          <button onclick="closeContactModal()" class="w-8 h-8 rounded-full bg-white/10 hover:bg-white/20 text-white flex items-center justify-center font-bold text-sm cursor-pointer">
+            &times;
+          </button>
+        </div>
+        <h3 class="font-editorial text-3xl text-white mt-4">Get in Touch</h3>
+        <p class="text-xs text-[#D7DEC9] mt-1">Send a brief below or connect directly on WhatsApp, Email, or LinkedIn.</p>
+      </div>
+
+      <div class="p-6 space-y-5 bg-parchment-light">
+        <!-- Direct Action Pills -->
+        <div class="grid grid-cols-3 gap-2 text-center text-xs font-semibold">
+          <a href="https://wa.me/916363704157?text=Hi%20Meezan%2C%20I%20reviewed%20your%20portfolio%20and%20would%20like%20to%20connect." target="_blank" rel="noopener noreferrer" class="py-2.5 px-2 rounded-xl bg-forest-sage text-forest-dark border border-forest-moss/30 hover:bg-forest-moss/20 transition-colors">
+            WhatsApp &nearr;
+          </a>
+          <a href="mailto:itsmeezanmehdi@gmail.com?subject=Opportunity%20for%20Meezan%20Mehdi" class="py-2.5 px-2 rounded-xl bg-white text-forest-deep border border-parchment-border hover:bg-parchment-base transition-colors">
+            Direct Email &nearr;
+          </a>
+          <a href="https://www.linkedin.com/in/meezanmehdi" target="_blank" rel="noopener noreferrer" class="py-2.5 px-2 rounded-xl bg-white text-forest-deep border border-parchment-border hover:bg-parchment-base transition-colors">
+            LinkedIn &nearr;
+          </a>
+        </div>
+
+        <form onsubmit="handleModalContactSubmit(event)" class="space-y-3.5">
+          <div>
+            <label class="block text-xs font-semibold text-forest-deep mb-1">Inquiry Type</label>
+            <select id="modalInquiryType" class="w-full rounded-xl border border-parchment-border bg-white px-3.5 py-2.5 text-xs font-medium text-forest-deep focus:outline-none focus:border-forest-dark">
+              <option value="Full-Time Role">Full-Time Role (Remote / Hybrid)</option>
+              <option value="Monthly Retainer">Monthly Social Media / LinkedIn Retainer</option>
+              <option value="Meta Ads Campaign">Meta Ads Lead Generation Campaign</option>
+              <option value="Influencer & Creative">Influencer Ops &amp; Creative Production</option>
+            </select>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <div>
+              <label class="block text-xs font-semibold text-forest-deep mb-1">Your Name *</label>
+              <input id="modalName" type="text" required placeholder="Your name" class="w-full rounded-xl border border-parchment-border bg-white px-3.5 py-2.5 text-xs text-forest-deep focus:outline-none focus:border-forest-dark" />
+            </div>
+            <div>
+              <label class="block text-xs font-semibold text-forest-deep mb-1">Your Email *</label>
+              <input id="modalEmail" type="email" required placeholder="you@company.com" class="w-full rounded-xl border border-parchment-border bg-white px-3.5 py-2.5 text-xs text-forest-deep focus:outline-none focus:border-forest-dark" />
+            </div>
+          </div>
+          <div>
+            <label class="block text-xs font-semibold text-forest-deep mb-1">Message / Brief *</label>
+            <textarea id="modalMessage" rows="3" required placeholder="Tell me about the role, project scope, or timeline..." class="w-full rounded-xl border border-parchment-border bg-white px-3.5 py-2.5 text-xs text-forest-deep focus:outline-none focus:border-forest-dark"></textarea>
+          </div>
+
+          <div class="flex gap-2.5 pt-1">
+            <button type="submit" class="flex-1 bg-forest-dark hover:bg-forest-hover text-parchment-light text-xs font-semibold py-3 rounded-full transition-colors cursor-pointer">
+              Send via Email &rarr;
+            </button>
+            <button type="button" onclick="sendModalToWhatsApp()" class="bg-[#88A62E] hover:bg-[#97B737] text-forest-deep text-xs font-semibold px-4 py-3 rounded-full transition-colors cursor-pointer">
+              WhatsApp &nearr;
+            </button>
+          </div>
+        </form>
+
+        <div class="pt-3 border-t border-parchment-sand flex items-center justify-between text-[11px] text-forest-olive">
+          <span>itsmeezanmehdi@gmail.com &bull; +91 6363704157</span>
+          <button onclick="copyText('itsmeezanmehdi@gmail.com')" class="text-forest-mossDark font-semibold hover:underline cursor-pointer">Copy Email</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="hidden fixed bottom-5 right-5 z-50 bg-forest-dark text-parchment-light text-xs font-semibold px-4 py-3 rounded-full shadow-lg border border-white/10">
+    Copied to clipboard!
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- JAVASCRIPT: FILTERS, CASE MODAL, FAQ & CLIPBOARD                      -->
+  <!-- ===================================================================== -->
+  <script>
+    // 1. Portfolio Category Filtering
+    function filterPortfolio(category, btn) {
+      document.querySelectorAll('.port-filter').forEach(b => {
+        b.classList.remove('active', 'bg-forest-dark', 'text-parchment-light');
+        b.classList.add('bg-parchment-light', 'text-forest-deep', 'border', 'border-parchment-border');
+      });
+      btn.classList.add('active', 'bg-forest-dark', 'text-parchment-light');
+      btn.classList.remove('bg-parchment-light', 'text-forest-deep', 'border', 'border-parchment-border');
+
+      document.querySelectorAll('.port-card').forEach(card => {
+        if (category === 'all' || card.dataset.category === category) {
+          card.style.display = 'flex';
+        } else {
+          card.style.display = 'none';
+        }
+      });
+    }
+
+    // 2. Detailed Case Study Modal Data
+    const caseDetails = {
+      swiss: {
+        tag: 'Case 01 // LinkedIn B2B Growth & Employer Branding',
+        title: 'Swiss Connect Solutions — 500K+ Organic LinkedIn Impressions',
+        subtitle: 'Recruitment & Employer Branding • UAE, GCC & Moldova',
+        summary: 'Managed end-to-end LinkedIn content strategy, audience engagement, and employer-branding campaigns for Swiss Connect Solutions—generating 500,000+ total organic impressions (320,477 tracked in Jun–Dec 2026) and growing the page to 15,507+ followers with zero paid spend.',
+        metrics: [
+          { label: 'Total Impressions', value: '500,000+' },
+          { label: 'Tracked (6 Mos)', value: '320,477' },
+          { label: 'Total Followers', value: '15,507+' },
+          { label: 'Out-of-Network', value: '40%' }
+        ],
+        bullets: [
+          'Developed high-contrast recruitment campaigns ("Building Bridges. Connecting Talent.", "The Right Hire Might Be The Missing Piece", "Manual Hiring is Holding Your Business Back").',
+          'Generated 2,013 reactions (+22.1%), 225 comments, 51 reposts (+13.3%), and reached 45,588 unique LinkedIn members.',
+          'Created AI-assisted recruitment video content supporting Moldova and CIS talent partnerships.'
+        ],
+        links: [
+          { label: 'Watch CIS Recruitment Video Reel ↗', url: 'https://drive.google.com/file/d/1NPR360dSCvz90CCiNMJgXQUky6CZjuGi/view?usp=sharing' }
+        ]
+      },
+      fitness: {
+        tag: 'Case 02 // Paid Ads & Lead Generation',
+        title: 'Premium Fitness Offer — 57 Qualified Leads in 2 Days at ₹27.87 CPL',
+        subtitle: 'Meta Ads Manager • Urban Professionals (India)',
+        summary: 'Planned, launched, and optimized a Meta Ads Instant Form lead generation campaign using Campaign Budget Optimization (CBO) and A/B tested creatives—delivering 57 qualified leads on a ₹1,588.45 test budget.',
+        metrics: [
+          { label: 'Qualified Leads', value: '57 Forms' },
+          { label: 'Avg Cost Per Lead', value: '₹27.87' },
+          { label: 'Amount Spent', value: '₹1,588.45' },
+          { label: 'Impressions', value: '12,608' }
+        ],
+        bullets: [
+          'Configured Campaign Budget Optimization (CBO) on a ₹500/day budget with broad audience targeting.',
+          'A/B tested multiple AI-assisted ad creatives to lower acquisition costs and maximize form completion rates.'
+        ],
+        links: []
+      },
+      'hong-sau': {
+        tag: 'Case 03 // Social Media & Influencer Marketing',
+        title: 'Hong Sau Resorts & Hospitality — 200K+ Views & 15 Creators/Mo',
+        subtitle: 'Bangalore & Sakleshpur, India • Multi-Account Management',
+        summary: 'Led short-form video strategy, creator partnerships (15 regional creators/month in the 50K–100K follower tier), and community management across hospitality, restaurant, and salon accounts—generating 1M+ combined impressions.',
+        metrics: [
+          { label: 'Organic Video Views', value: '200,000+' },
+          { label: 'Combined Reach', value: '1M+ Impr.' },
+          { label: 'Creators / Month', value: '15 (50K–100K)' },
+          { label: 'Resort Guests', value: '900+ / 3 Mos' }
+        ],
+        bullets: [
+          'Directed short-form Reels storytelling driving 230.7K 30-day views for Hong Sau Resorts and 2.7L 30-day views for multi-location restaurant accounts.',
+          'Managed 15 monthly creator collaborations at Hong Sau Resorts and 10+ regional influencer campaigns for ExtraGlam Salon.'
+        ],
+        links: []
+      },
+      serene: {
+        tag: 'Case 04 // Creative Strategy, Copy & Revenue Growth',
+        title: 'Serene Media — Agency Ad Concepts & AED 4,000/mo Client MRR',
+        subtitle: 'Dubai, UAE (Remote) • Nov 2025 – Present',
+        summary: 'Developed high-converting creative concepts and marketing copywriting for Serene Media while executing targeted LinkedIn outreach that directly secured a new agency client worth AED 4,000/month in recurring revenue.',
+        metrics: [
+          { label: 'New Client MRR', value: 'AED 4,000/mo' },
+          { label: 'Accounts Managed', value: '4 Verticals' },
+          { label: 'Campaign Style', value: 'Visual Metaphor' },
+          { label: 'Core Role', value: 'Copy & Strategy' }
+        ],
+        bullets: [
+          'Conceptualized agency campaign visuals including "Eagle Eye SEO", "Brand Without Digital Marketing Looks Like This", and "10 Ways to Turn Social Media Into Sales".',
+          'Combined outbound LinkedIn positioning with agency proof assets to close recurring monthly revenue.'
+        ],
+        links: []
+      },
+      jewellery: {
+        tag: 'Case 05 // Luxury Grid Planning & AI-Assisted Video Production',
+        title: 'Fine Jewellery Grid & AI-Assisted Commercial Video Reels',
+        subtitle: 'Instagram Grid Identity & AI Creative Production',
+        summary: 'Planned cohesive 6-tile luxury Instagram grids ("The Gold Collection", "The Fine Jewellery Edit") and utilized AI tools to produce commercial product & brand storytelling videos from concept to final cut.',
+        metrics: [
+          { label: 'Grid Identity', value: '6-Tile Luxury' },
+          { label: 'Video Assets', value: '3 Produced Reels' },
+          { label: 'Tools Used', value: 'Canva + AI Video' },
+          { label: 'Focus', value: 'Brand Aesthetic' }
+        ],
+        bullets: [
+          'Designed consistent warm-toned typography and product storytelling grids for fine jewellery collections.',
+          'Produced AI-assisted commercial videos including a Timex Marlin watch spec ad, CIS recruitment explainer, and brand storytelling reel.'
+        ],
+        links: [
+          { label: 'Watch Timex Marlin Spec Video ↗', url: 'https://drive.google.com/file/d/1K3DAYXU_9FWFoSe-Hw_MVjxiOtWNsUZJ/view?usp=sharing' },
+          { label: 'Watch CIS Recruitment Video ↗', url: 'https://drive.google.com/file/d/1NPR360dSCvz90CCiNMJgXQUky6CZjuGi/view?usp=sharing' },
+          { label: 'Watch Brand Storytelling Video ↗', url: 'https://drive.google.com/file/d/1K-5geoNStTDy0RelQDqe-coA1ak5S69S/view?usp=sharing' }
+        ]
+      },
+      email: {
+        tag: 'Case 06 // Email Marketing & Lifecycle Automation',
+        title: 'Hospitality Email Automation — Welcome, Recovery & Review Flows',
+        subtitle: 'Hong Sau Resorts • Design, Copywriting & Workflow Setup',
+        summary: 'Designed, wrote, and configured three automated hospitality email sequences—converting website inquiries into bookings, recovering abandoned reservations, and capturing post-checkout guest reviews.',
+        metrics: [
+          { label: 'Automated Flows', value: '3 Sequences' },
+          { label: 'Email Designs', value: '12 Templates' },
+          { label: 'Offer Hook', value: 'WELCOME10' },
+          { label: 'Review Funnel', value: '30-Sec Capture' }
+        ],
+        bullets: [
+          'Welcome Email Flow (5-part series): "Where Every Stay Feels Like Coming Home", social proof testimonials, and WELCOME10 urgency triggers.',
+          'Abandoned Booking Flow (4-part series): "You Left a Dream Halfway" & "Still Thinking About It?" room-hold recovery emails.',
+          'Post-Checkout Flow (3-part series): "Tell Us How We Did" 30-second review capture and guest photo memory uploads.'
+        ],
+        links: []
+      }
+    };
+
+    function openCaseModal(key) {
+      const item = caseDetails[key];
+      if (!item) return;
+
+      document.getElementById('caseModalTag').textContent = item.tag;
+
+      const metricsHtml = item.metrics.map(m => `
+        <div class="p-3.5 rounded-2xl bg-parchment-light border border-parchment-border">
+          <div class="text-[11px] text-forest-olive">${m.label}</div>
+          <div class="font-editorial text-2xl text-forest-deep mt-0.5">${m.value}</div>
+        </div>
+      `).join('');
+
+      const bulletsHtml = item.bullets.map(b => `
+        <li class="flex items-start gap-2.5 text-xs sm:text-sm text-[#4A4E44] leading-relaxed">
+          <span class="text-forest-mossDark font-bold mt-0.5">&#10003;</span>
+          <span>${b}</span>
+        </li>
+      `).join('');
+
+      const linksHtml = item.links.length ? `
+        <div class="mt-6 pt-5 border-t border-parchment-sand">
+          <div class="text-xs font-bold text-forest-deep mb-2.5">Produced Video Assets (Google Drive):</div>
+          <div class="flex flex-wrap gap-2">
+            ${item.links.map(l => `
+              <a href="${l.url}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center px-4 py-2 rounded-full bg-forest-sage text-forest-dark hover:bg-forest-dark hover:text-parchment-light text-xs font-semibold transition-colors">
+                ${l.label}
+              </a>
+            `).join('')}
+          </div>
+        </div>
+      ` : '';
+
+      document.getElementById('caseModalContent').innerHTML = `
+        <div class="text-xs font-semibold text-forest-olive mb-1">${item.subtitle}</div>
+        <h3 class="font-editorial text-3xl text-forest-deep leading-tight mb-3">${item.title}</h3>
+        <p class="text-xs sm:text-sm text-[#4A4E44] leading-relaxed mb-6">${item.summary}</p>
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 mb-6">${metricsHtml}</div>
+        <div class="text-xs font-bold uppercase tracking-wider text-forest-olive mb-3">Execution &amp; Deliverables</div>
+        <ul class="space-y-2.5">${bulletsHtml}</ul>
+        ${linksHtml}
+      `;
+
+      document.getElementById('caseModal').classList.remove('hidden');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeCaseModal() {
+      document.getElementById('caseModal').classList.add('hidden');
+      document.body.style.overflow = '';
+    }
+
+    // 3. FAQ Accordion
+    function toggleFaq(btn) {
+      btn.closest('.faq-item').classList.toggle('open');
+    }
+
+    // 4. Contact Modal & Direct Handlers
+    function openContactModal() {
+      document.getElementById('contactModal').classList.remove('hidden');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeContactModal() {
+      document.getElementById('contactModal').classList.add('hidden');
+      document.body.style.overflow = '';
+    }
+
+    function handleModalContactSubmit(e) {
+      e.preventDefault();
+      const type = document.getElementById('modalInquiryType').value;
+      const name = document.getElementById('modalName').value.trim();
+      const email = document.getElementById('modalEmail').value.trim();
+      const msg = document.getElementById('modalMessage').value.trim();
+
+      const subject = encodeURIComponent(`[${type}] Inquiry from ${name}`);
+      const body = encodeURIComponent(`Hi Meezan,\n\nName: ${name}\nEmail: ${email}\nInquiry Type: ${type}\n\nDetails:\n${msg}`);
+      window.location.href = `mailto:itsmeezanmehdi@gmail.com?subject=${subject}&body=${body}`;
+    }
+
+    function sendModalToWhatsApp() {
+      const type = document.getElementById('modalInquiryType').value;
+      const name = document.getElementById('modalName').value.trim() || 'there';
+      const msg = document.getElementById('modalMessage').value.trim() || 'I reviewed your portfolio and would like to connect.';
+      const text = encodeURIComponent(`Hi Meezan, I'm ${name} (${type}).\n\n${msg}`);
+      window.open(`https://wa.me/916363704157?text=${text}`, '_blank', 'noopener,noreferrer');
+    }
+
+    // 5. Mobile Nav & Clipboard Copy Utility
+    function toggleMobileNav() {
+      document.getElementById('mobileNav').classList.toggle('hidden');
+    }
+
+    function copyText(text) {
+      const el = document.createElement('textarea');
+      el.value = text;
+      el.style.position = 'fixed';
+      el.style.opacity = '0';
+      document.body.appendChild(el);
+      el.select();
+      try {
+        document.execCommand('copy');
+        const toast = document.getElementById('toast');
+        toast.textContent = `Copied: ${text}`;
+        toast.classList.remove('hidden');
+        clearTimeout(window._toastTimer);
+        window._toastTimer = setTimeout(() => toast.classList.add('hidden'), 2400);
+      } catch (e) {}
+      document.body.removeChild(el);
+    }
+
+    // Close modals on Escape or backdrop click
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        closeCaseModal();
+        closeContactModal();
+      }
+    });
+    document.getElementById('caseModal').addEventListener('click', (e) => {
+      if (e.target.id === 'caseModal') closeCaseModal();
+    });
+    document.getElementById('contactModal').addEventListener('click', (e) => {
+      if (e.target.id === 'contactModal') closeContactModal();
+    });
+  </script>
+</body>
+</html>
